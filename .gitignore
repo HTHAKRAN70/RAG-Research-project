@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+.deepeval/
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+chroma_db/
+checkpoints.db
+checkpoints.db-shm
+checkpoints.db-wal
