@@ -28,7 +28,7 @@ from backend.vector_store import add_paper
 
 load_dotenv()
 
-PDF_PATH            = "documents/Openclaw_Research_Report.pdf"
+PDF_PATH            = "documents/attention-is-all-you-need-Paper.pdf"
 GOLDENS_FILE        = Path("goldens.json")
 MAX_CONTEXTS        = 5
 GOLDENS_PER_CONTEXT = 2
